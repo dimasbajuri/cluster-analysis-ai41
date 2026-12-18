@@ -15,9 +15,9 @@ Proyek ini mengelompokkan 10.000 catatan proses manufaktur tanpa memakai label k
 
 | Nama | NRP | Kontribusi |
 |---|---|---|
-| Dimas Rizki Gemilang Bajuri | 5052241040 | [isi kontribusi] |
-| Mochammad Alief Afghani | 5052241008 | [isi kontribusi] |
-| Bassa Bhaskara Desno Gabrihi | 5052241030 | [isi kontribusi] |
+| Dimas Rizki Gemilang Bajuri | 5052241040 | Membangun notebook analisis utama: pemuatan dan eksplorasi data, pemeriksaan kualitas data dan outlier, persiapan fitur, tiga eksperimen ruang representasi (StandardScaler, RobustScaler, PCA), implementasi K-Means, K-Medoids, Hierarchical (perbandingan linkage), dan DBSCAN (grid eps dan min_samples), stabilitas antar-seed, serta profiling cluster dan uji post-hoc. Membuat dan mengelola repositori GitHub beserta `requirements.txt`. |
+| Bassa Bhaskara Desno Gabrihi | 5052241030 | Meninjau kesesuaian notebook dengan instruksi final project, lalu memperbaikinya: menambahkan pertanyaan analisis dan unit observasi, cadangan data lokal, perbandingan antar-ruang dengan ARI, uji stabilitas subsampel 80%, justifikasi pemilihan k = 4, Cramér's V, sintesis post-hoc, serta kesimpulan, rekomendasi, dan keterbatasan. Menyusun README, memverifikasi seluruh angka terhadap output notebook, dan merancang konten serta alur infografis. |
+| Mochammad Alief Afghani | 5052241008 | Mengembangkan infografis hingga versi final: menyusun tata letak, ilustrasi, grafik, dan tipografi agar terbaca saat ditayangkan, memastikan angka dan label konsisten dengan notebook, serta menyiapkan PDF satu halaman portrait untuk pengumpulan. |
 
 ## Sumber Data
 
