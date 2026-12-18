@@ -61,7 +61,10 @@ Notebook mengambil data langsung dari UCI melalui `ucimlrepo`. Jika koneksi gaga
 
 ## Deklarasi Penggunaan AI
 
-- **Alat AI:** Claude (Anthropic). [Tambahkan alat AI lain yang dipakai tim, bila ada.]
-- **Tujuan penggunaan:** meninjau kesesuaian metodologi dengan instruksi final project, menelusuri kelemahan evaluasi, membantu menulis kode analisis tambahan, dan menyunting teks penjelasan.
-- **Bagian yang dibantu:** notebook (sel pemuatan data dengan cadangan CSV lokal; perbandingan antar-ruang representasi memakai ARI; uji stabilitas subsampel 80%; perbandingan k = 3 vs k = 4; perhitungan Cramér's V; sintesis post-hoc; rumusan pertanyaan analisis, rekomendasi, dan kesimpulan) serta README ini.
-- **Verifikasi oleh tim:** [isi cara tim memeriksa, misalnya: menjalankan ulang notebook dari awal hingga akhir tanpa galat, mencocokkan angka pada infografis (Silhouette, ARI, tingkat kegagalan per cluster, Cramér's V) dengan output notebook, dan memeriksa ulang setiap interpretasi terhadap tabel profil cluster.]
+- **Alat AI:** ChatGPT (OpenAI), Gemini (Google), dan Claude (Anthropic).
+- **Tujuan penggunaan:**
+  - ChatGPT: berdiskusi untuk menyusun *workflow* dan kerangka (*framework*) awal analisis, serta mengevaluasi hasil analisis yang dirasa belum sesuai dengan tujuan awal tim.
+  - Gemini: menyempurnakan kode yang sudah ditulis tim di awal.
+  - Claude: meninjau kesesuaian metodologi dengan instruksi final project, menambahkan pemeriksaan evaluasi, dan membantu penyuntingan teks.
+- **Bagian yang dibantu:** rencana awal analisis, sebagian besar kode notebook, dan evaluasi hasil analisis. Secara khusus, Claude membantu bagian pemuatan data dengan cadangan CSV lokal, perbandingan antar-ruang representasi (ARI), uji stabilitas subsampel 80%, perbandingan k = 3 vs k = 4, Cramér's V, sintesis post-hoc, kesimpulan, README ini, serta penyusunan tata letak infografis (seluruh angka diambil dari output notebook).
+- **Verifikasi oleh tim:** hasil diskusi *framework*/*workflow* ditelaah kembali sampai masuk akal dan konsisten; kode hasil AI dibaca dan dipahami kembali untuk memastikan masih sesuai dengan keinginan tim dan alur kode awal; notebook dijalankan ulang dari awal hingga akhir tanpa galat; dan angka pada infografis dicocokkan dengan output notebook.
